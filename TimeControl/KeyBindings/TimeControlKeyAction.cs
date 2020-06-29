@@ -28,7 +28,13 @@
         WarpForNOrbits = 21,
 
         WarpToVesselOrbitLocation = 22,
-        WarpForNTimeIncrements = 23
+        WarpForNTimeIncrements = 23,
+
+        HyperRateChangeToLowerRate = 24,
+        HyperRateChangeToHigherRate = 25,
+
+        HyperAndSloMoSlowDownTime = 26,
+        HyperAndSloMoSpeedUpTime = 27
     }
 }
 /*
